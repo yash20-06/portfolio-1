@@ -1,0 +1,582 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background-color: black;
+}
+#home{
+    width: 100%;
+    height: 100vh;
+    background-image: url(creatvise-9aPydE1dICI-unsplash.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-bottom: 3px solid white;
+}
+nav{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 10px;
+    margin: 0;
+    box-shadow: 2px -3px 4px 4px rgb(0, 0, 0);
+    position: fixed;
+    z-index: 1;
+    background-color: transparent;
+}
+ul li{
+    display: inline-block;
+}
+#yash span{
+    color: purple;
+}
+/* #yash{
+    color: blue;
+} */
+ul li a{
+    text-decoration: none;
+    color: rgb(255, 253, 253);
+    font-size: 25px;
+    margin-right: 20px;
+    margin-left: 20px;
+    padding: 5px 10px;
+    transition:0.3s, transform 0.5s;
+    transition-property: all;
+    border-radius: 15px;
+}
+ul li a:hover{
+   /* outline: 2px solid purple;  */
+   /* outline size pr effect daale bina border bna deta hai */
+/* background-image: linear-gradient(to left bottom,blue,purple); */
+background-color: purple;
+}
+.container h1{
+    margin-left: 30px;
+    font-size: 40px;
+    color: white;
+}
+.all-text{
+    width: 100%;
+    height: 70vh;
+    position: relative;
+    /* top: 15vh; */
+    bottom: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.profilepic{
+    width: 410px;
+    height:410px;
+    border-radius: 50%;
+    border: 5px solid purple;
+}
+.profilepic img{
+     width: 400px;
+    height: 400px;
+    border-radius: 50%;
+}
+.search input{
+    width: 30vw;
+    height: 45px;
+    border: none;
+    border-top-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    text-align: center;
+    font-size: 20px;
+    margin-top: 10px;
+}
+.button{
+ margin-right: 40px;
+}
+.con a{
+text-decoration: none;
+padding: 10px 25px;
+    border: 2px solid purple;
+    border-radius: 30px;
+    font-size: 25px;
+    color:white;
+    margin-right: 15px;
+} 
+.con a:hover{
+    background-image: linear-gradient(to left bottom,blue,purple);
+}
+
+.text-container{
+    text-align: center;
+    width: 600px;
+    height: 300px;
+    color: white;
+    padding: 60px 10px;
+}
+.text-container p{
+    font-size: 30px;
+    color: yellow;
+}
+.text-container i{
+    color: white;
+    font-size: 30px;
+    margin-top: 20px;
+    margin-left: 10px;
+    transition: 0.3s,transform 0.5s;
+}
+.text-container i:hover{
+    transform: translateY(-10px);
+    color: yellow;
+}
+.all{
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    /* position: relative;
+    top: 10px;
+    bottom: 40px; */
+    flex-wrap: wrap;
+    /* background-color: aqua; */
+    padding: 60px 10px 80px 10px;
+}
+.skill{
+    width: 300px;
+    /* height:400px; */
+    border-radius: 20px;
+    padding: 20PX;
+    text-align: center;
+    color: white;
+}
+.skill h1{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+.skill ol li{
+    list-style-type: none;
+    font-size:20px;
+    margin-top: 20px;
+}
+#skillbtn{
+    height: 5px;
+    width: 130px;
+    margin-bottom: 30px;
+}
+.education{
+     width: 300px;
+    /* height: 400px; */
+    border-radius: 20px;
+    text-align: center;
+    padding: 20px;
+    color: white;
+}
+#edubtn{
+    height: 5px;
+    width: 250px;
+    margin-bottom: 30px;
+}
+.education h1{
+       font-size: 40px;
+       margin-bottom: 10px;
+}
+.education p{
+    margin-bottom: 30px;
+    font-size: 20px;
+}
+.image{
+     width:300px;
+    height: 400px;
+    background-color:white;
+    border-radius: 20px;
+    background-image: url(denim\ shirt.jpg);
+    background-size: cover;
+    border: 5px solid purple;
+}
+.line{
+     width: 10px;
+    height: 400px;
+    background-color: white;
+    border-radius: 4px;
+    background-image:linear-gradient(to bottom,purple,rgb(57, 57, 206));
+}
+.about-container{
+    text-align: center;
+    width: 100%;
+    /* height: 100vh; */
+}
+.aboutme{
+ margin-top: 3px;
+   margin-bottom: 0px; 
+   padding-top: 40px;
+}
+.aboutme h1{
+    font-size: 50px;
+    color: white;
+}
+#about{
+    background-image: url(faded_gallery-JEludq8wsD8-unsplash.jpg);
+    background-size: cover;
+    border-bottom: 3px solid white;
+}
+#project{
+    background-image: url(project\ background.jpg);
+    background-size: cover;
+     border-bottom: 3px solid white;
+}
+.pro-container{
+/* height: 100vh; */
+    width: 100%;
+    margin-top: 3px;
+    text-align: center;
+}
+.projectheading h1{
+    color: white;
+font-size: 50px;
+padding-top: 50px;
+}
+.sub-project-all{
+    margin-top: 40px;
+    /* height: 70vh; */
+    width:80vw;
+    position: relative;
+    left: 10%;
+    bottom: 40px;
+    padding: 40px;
+    top: 20px;
+    padding-bottom: 80px;
+    /* flex-wrap: wrap; */
+}
+.sub-pro{
+    width: 100%;
+    height: 50%;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.pro{
+    background-color: transparent;
+    /* height: 200px; */
+    width: 400px;
+    padding: 20px;
+    border-radius: 20px;
+     transition: 0.3s,transform 0.5s;
+     margin-top: 10px;
+     border: 2px solid purple;
+     color: white;
+}
+.pro h2{
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+.pro a i{
+    color: white;
+    font-size: 30px;
+    margin-top: 20px;
+}
+.pro:hover{
+    background-color: blueviolet;
+}
+#left-unit:hover{
+    transform:translate(-30px,30px);
+}
+#left-todo:hover{
+    transform: translate(-30px,-30px);
+}
+#right-port:hover{
+    transform: translate(30px,30px);
+}
+#right-netflix:hover{
+    transform: translate(30px,-30px);
+}
+#contact{
+    background-image: url(contact\ back.jpg);
+    background-size: cover;
+}
+.contact-container{
+    /* height: 100%; */
+    width: 100%;
+    text-align: center;
+    margin-top: 5px;
+    padding-top:20px ;
+}
+.contact-container h1{
+    font-size: 50px;
+    color: white;
+}
+.info{
+    width: 90vw;
+    /* height: 80vh; */
+    position: relative;
+    left: 5%;
+    top: 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    /* background-color: aqua; */
+    padding-bottom: 60px;
+}
+.call{
+    /* height: 100%; */
+    /* background-color: blue; */
+    width: 400px;
+    margin-top: 20px;
+  
+}
+.contact-form{
+     /* height: 100%; */
+    width: 750px;
+}
+.last-img{
+    height: 400px;
+    width: 400px;
+    background-image: url(me\ in\ white\ shirt.jpg);
+    background-size: cover;
+    background-position:center;
+    border-radius: 50%;
+    position: relative;
+    top: 15%;
+    border: 5px solid purple;
+    /* background-color: aqua; */
+    background-image: linear-gradient(ro right,blue,purple);
+    animation: glow-last-img 1s linear infinite;
+}
+.contact-num i{
+    margin-top: 10px;
+    margin-bottom: 0;
+    font-size: 25px;
+    margin-right: 10px;
+    text-align: center;
+    color: white;
+    transition: 0.3s,transform 0.5s;
+}
+.contact-num i:hover{
+    transform: translateY(-10px);
+    color: blueviolet;
+    cursor: pointer;
+}
+.contact-form{
+    padding: 20px;
+}
+label{
+    font-size: 20px;
+    display: block;
+    color: white;
+}
+input{
+    color: white;
+    height: 45px;
+    width: 400px;
+    margin: 5px;
+    border-radius: 10px;
+    text-align: center;
+    background-color: transparent;
+}
+input::placeholder{
+    color: rgb(94, 88, 88);
+}
+.heading h1{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+#address{
+     height: 80px;
+     width: 400px;
+     border-radius: 10px;
+     text-align: center;
+     padding: 5px;
+     font-size: 20px;
+     background-color: transparent;
+     color: white;
+}
+#address::placeholder{
+    color: rgb(94, 88, 88);
+    font-family: 'Times New Roman', Times, serif;
+}
+#submit{
+    height: 50px;
+    margin-top: 15px;
+    width: 150px;
+    font-size: 20px;
+    color: white;
+    border-radius: 20px;
+    border: 2px solid purple;
+    background-color: transparent;
+    transition: background-color 0.3s ease-in;
+}
+#submit:hover{
+    /* background-image: linear-gradient(to right top,blue,purple); */
+    background-color: purple;
+}
+.resume{
+text-decoration: none;
+font-size: 25px;
+padding: 10px 35px;
+width: 250px;
+color: white;
+border-radius: 20px;
+position: relative;
+top:25px;
+border: 2px solid purple;
+transition: background-color 0.3s ease-in;
+}
+.resume:hover{
+    /* background-image: linear-gradient(to right top,blue,purple); */
+    background-color: purple;
+}
+nav .fa-solid{
+ display: none;
+}
+.fa-x{
+    display: none;
+}
+.loader{
+    background-color: transparent;
+    width: 420px;
+    height: 420px;
+    position: relative;
+    top: 23vh;
+    left: 17vh;
+    z-index: 2;
+    border-radius: 50%;
+    border: 10px solid purple;
+    border-top: 10px solid blue;
+animation:loading 1s linear infinite;
+}
+#yashk span{
+color: yellow;
+}
+@media (max-width:600px) {
+    /* .con{
+        display: none;
+    } */
+    nav .fa-bars{
+    display: block;
+    font-size: 25px;
+    color: white;
+}
+.image{
+    width: 250px;
+    height: 350px;
+}
+.text-container i{
+    font-size: 20px;
+}
+.text-container{
+    position: relative;
+    top: 55%;
+    text-align: center;
+}
+#home{
+    height: 60%;
+}
+.text-container p{
+    font-size: 20px;
+}
+.con{
+display: none;
+}
+input{
+    width: 250px;
+}
+#address{
+    width: 250px;
+}
+.container h1{
+    font-size: 30px;
+}
+ /* .loader{
+    position: relative;
+    left:10vw;
+        height: 320px;
+    width: 320px;
+    text-align: center;
+    display: none;
+ }   */
+    .loader{
+        display: none;
+    }
+    nav ul{
+        background-color: rgba(128, 0, 128, 0.662);
+        position: fixed;
+        top: 0;
+        right: -200px;
+        width: 200px;
+        height: 100vh;
+        z-index: 2;
+        padding: 50px;
+transition: right 0.5s;
+    }
+    nav ul .fa-solid{
+        display: block;
+        font-size: 20px;
+        color: white;
+        /* position: absolute;
+        top:25px;
+        left:25px; */
+    }
+    nav ul li{
+        display: block;
+        margin-top: 10px;
+    }
+    .call{
+        width: 250px;
+    }
+    .last-img{
+        height: 250px;
+        width: 250px;
+    }
+.profilepic{
+    display: none;
+}
+.line{
+    display: none;
+}
+.contact-num{
+    font-size: 20px;
+}
+.resume{
+   position: relative;
+   bottom: 10px;
+}
+.contact-form{
+    margin-top: 30px;
+}
+#left-unit:hover{
+    transform: translateX(-40px);
+}
+#left-todo:hover{
+    transform: translateX(-40px);
+}
+#right-netflix:hover{
+    transform: translateX(40px);
+}
+#right-port:hover{
+    transform: translateX(40px);
+}
+}
+@keyframes loading{
+    0%{
+        transform: rotate(0deg);
+        box-shadow: 0 0 10px rgb(11, 15, 208),0 0 20px rgb(46, 5, 208);
+    }
+    100%{
+        transform: rotate(360deg);
+        box-shadow: 0 0 30px rgb(52, 6, 217),0 0 40px rgb(70, 128, 0);
+    }
+}
+@keyframes glow-last-img{
+    0%{
+        box-shadow: 0 0 5px purple,0 0 10px purple;
+    }
+    50%{
+        box-shadow: 0 0 20px purple,0 0 40px purple;
+    }
+    100%{
+        box-shadow: 0 0 5px purple,0 0 10px purple;
+    }
+}
